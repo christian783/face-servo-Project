@@ -10,6 +10,8 @@ import ujson as json
 from machine import Pin, PWM
 from umqtt.simple import MQTTClient
 
+import utils.transport
+import utils.session
 # CONFIGURATION - EDIT THESE VALUES
 WIFI_SSID = "RCA"
 WIFI_PASS = "password123"
