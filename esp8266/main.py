@@ -2,6 +2,7 @@
 # ESP8266 Servo Controller - Face Tracking System
 # Based on Gabriel Baziramwabo's ESP8266 MQTT implementation
 
+import utils.session
 import time
 import network
 import machine
